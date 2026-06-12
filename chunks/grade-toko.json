@@ -1,0 +1,6 @@
+{
+  "id": "grade-toko",
+  "title": "Grade Toko Alfamind",
+  "content": "Grade Toko adalah tingkatan toko Store Owner berdasarkan akumulasi penjualan Produk Utama sejak bergabung. Ada 3 grade: 1) BASIC STORE - Grade awal saat pertama bergabung. Margin tambahan 1%. 2) SUPER STORE - Tercapai saat akumulasi net sales produk utama mencapai Rp7.500.000. Margin tambahan 3%. Target net sales bulanan Rp3.000.000. 3) MEGA STORE - Grade tertinggi saat akumulasi net sales produk utama mencapai Rp25.000.000. Margin tambahan 5%. Target net sales bulanan Rp5.000.000. Jika target tidak tercapai selama 3 bulan monitoring berturut-turut, grade akan turun (downgrade). Jika target tercapai di salah satu bulan monitoring, counter reset kembali ke 3 bulan.",
+  "related": ["keuntungan-store-owner", "simulasi-upgrade"]
+}

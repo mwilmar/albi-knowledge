@@ -1,0 +1,6 @@
+{
+  "id": "simulasi-income",
+  "title": "Simulasi Income Alfamind",
+  "content": "Contoh simulasi penjualan 1 jam tangan Alexandre Christie (Basic Store): Harga jual Rp1.560.000, margin langsung Rp140.540. Harga produk = Rp1.560.000 - Rp140.540 = Rp1.419.460. Net Sales = Rp1.419.460 / 1.11 (PPN) = Rp1.278.792. Margin tambahan: Basic Store 1% = Rp12.787, Super Store 3% = Rp38.363, Mega Store 5% = Rp63.936. Plus: 52 poin + cashback Rp35.000. TOTAL KEUNTUNGAN per jam tangan: Basic Store = Rp188.327, Super Store = Rp213.903, Mega Store = Rp239.476. Modal Rp0 (tidak perlu stok barang). Potensi income gabungan penjualan pribadi + komunitas bisa mencapai jutaan per bulan tergantung keaktifan.",
+  "related": ["keuntungan-store-owner", "grade-toko", "kategori-produk"]
+}

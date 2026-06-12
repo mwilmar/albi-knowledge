@@ -1,0 +1,6 @@
+{
+  "id": "fitur-aplikasi",
+  "title": "Fitur Aplikasi Alfamind",
+  "content": "Menu utama aplikasi Alfamind: 1) BERANDA - Halaman utama, akses cepat ke saldo, poin, referral, kategori produk, promo, pencarian produk. Bisa top up saldo (min Rp20.000) via BCA/BRI/BNI/Mandiri/DOKU. 2) TOKOSAYA - Etalase toko digital. Bisa atur profil toko, bagikan link toko ke konsumen (konsumen tidak perlu punya Alfamind), tambah produk, terima chat dari konsumen. 3) KOMUNITAS - Fitur bagikan kode referral, lihat daftar anggota/referral dan statusnya. 4) TRANSAKSI - Riwayat transaksi aplikasi dan transaksi TokoSaya, bisa filter berdasarkan tanggal. 5) AKUN SAYA - Dompet, pusat edukasi, pengaturan akun, panduan, layanan CS, performa toko (net sales/omset/keuntungan), daftar alamat, intip margin, penarikan keuntungan.",
+  "related": ["alfamind-intro", "tarik-keuntungan", "toko-saya"]
+}

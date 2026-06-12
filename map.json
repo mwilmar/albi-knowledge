@@ -1,0 +1,26 @@
+{
+  "version": "2026-06-12",
+  "base_url": "https://raw.githubusercontent.com/mwilmar/albi-knowledge/main/chunks/",
+  "entries": [
+    {"id": "alfamind-intro", "keywords": ["apa itu", "alfamind", "tentang", "pengertian", "penjelasan", "bisnis digital"], "title": "Apa itu Alfamind", "priority": 1},
+    {"id": "cara-bergabung", "keywords": ["daftar", "registrasi", "gabung", "join", "cara daftar", "bergabung", "download"], "title": "Cara Bergabung Alfamind", "priority": 1},
+    {"id": "kategori-produk", "keywords": ["produk", "kategori", "groceries", "ppob", "virtual", "pulsa", "token", "belanja", "jual apa"], "title": "Kategori Produk Alfamind", "priority": 1},
+    {"id": "keuntungan-store-owner", "keywords": ["keuntungan", "margin", "untung", "dapat", "income", "penghasilan", "profit", "bonus"], "title": "Keuntungan Store Owner", "priority": 1},
+    {"id": "grade-toko", "keywords": ["grade", "tingkatan", "basic", "super", "mega", "store", "naik grade", "upgrade", "downgrade"], "title": "Grade Toko Alfamind", "priority": 1},
+    {"id": "komunitas", "keywords": ["komunitas", "coordinator", "mentor", "ac", "am", "anggota", "tim", "support"], "title": "Pengembangan Komunitas", "priority": 1},
+    {"id": "rekrut", "keywords": ["rekrut", "ajak", "mengajak", "undang", "ring 1", "ring 2", "ring 3", "script"], "title": "Cara Rekrut Store Owner Baru", "priority": 1},
+    {"id": "mindset-rekrut", "keywords": ["mindset", "mental", "takut", "ditolak", "fixed", "growth", "motivasi", "pilar"], "title": "Mindset Rekrut", "priority": 2},
+    {"id": "psikologi-closing", "keywords": ["closing", "tutup", "deal", "psikologi", "yakin", "formula"], "title": "Psikologi Closing Rekrut", "priority": 2},
+    {"id": "ajak-teman-bonus", "keywords": ["ajak teman", "referral", "bonus 3%", "bonus 5%", "kode referral", "cashback 2%"], "title": "Program Ajak Teman Dapat Bonus", "priority": 1},
+    {"id": "program-gas30", "keywords": ["gas30", "gas 30", "bonus 100", "asuransi perjalanan", "store owner baru", "transaksi pertama"], "title": "Program GAS30", "priority": 1},
+    {"id": "misi-7-hari", "keywords": ["misi", "7 hari", "poin", "hadiah", "misi harian", "tugas"], "title": "Misi 7 Hari Berhadiah Poin", "priority": 2},
+    {"id": "tarik-keuntungan", "keywords": ["tarik", "cairkan", "withdraw", "rekening", "transfer", "ambil uang", "pencairan"], "title": "Fitur Tarik Keuntungan", "priority": 1},
+    {"id": "fitur-aplikasi", "keywords": ["fitur", "aplikasi", "menu", "beranda", "akun saya", "tombol", "cara pakai"], "title": "Fitur Aplikasi Alfamind", "priority": 2},
+    {"id": "toko-saya", "keywords": ["toko saya", "tokosaya", "etalase", "link toko", "bagikan", "share toko", "profil toko"], "title": "Fitur TokoSaya", "priority": 2},
+    {"id": "simulasi-income", "keywords": ["simulasi", "contoh", "hitung", "kalkulasi", "berapa", "penghasilan", "jam tangan"], "title": "Simulasi Income", "priority": 1},
+    {"id": "penjualan", "keywords": ["jual", "penjualan", "cara jual", "target", "tips jual", "mulai jualan"], "title": "Tips Penjualan", "priority": 1},
+    {"id": "inkubasi-30", "keywords": ["inkubasi", "bimbingan", "coach", "30 hari", "pendampingan", "kelas"], "title": "Program Inkubasi 30", "priority": 2},
+    {"id": "lms-alfamind", "keywords": ["lms", "belajar", "edukasi", "kelas", "quiz", "platform belajar", "pusat edukasi"], "title": "LMS Alfamind", "priority": 2},
+    {"id": "program-merchant", "keywords": ["merchant", "diskon", "restoran", "properti", "penawaran spesial"], "title": "Program Merchant", "priority": 3}
+  ]
+}

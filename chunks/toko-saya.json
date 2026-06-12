@@ -1,0 +1,6 @@
+{
+  "id": "toko-saya",
+  "title": "Fitur TokoSaya",
+  "content": "TokoSaya adalah etalase toko digital milik Store Owner. Fitur: 1) Profil Toko - data lengkap toko, pastikan nama mengandung unsur bisnis (contoh: Tiara Mart, Tiara Store). Nomor HP dan email bisa diubah. 2) Bagikan Toko - share link toko ke konsumen melalui WhatsApp, sosmed, dll. Konsumen TIDAK perlu punya aplikasi Alfamind untuk bertransaksi lewat link TokoSaya. 3) Chat - konsumen bisa mengirim pesan langsung ke Store Owner. 4) Tambah Produk - klik pencarian atau tanda panah pada produk lalu pilih 'Tambah ke TokoSaya'. Tips: bagikan link toko ke teman, keluarga, dan komunitas agar transaksi masuk ke toko virtual kamu.",
+  "related": ["fitur-aplikasi", "kategori-produk"]
+}
